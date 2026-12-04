@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Alfa Group Digital Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding-top: 85px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #001f3f, #021c34 );
+            color: #1a1a1a;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background:linear-gradient(to right, rgb(1, 1, 48),rgb(1, 1, 57));
+            color: white;
+            padding: 15px 25px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        nav a {
+            text-decoration: none;
+            background-color: rgb(8, 171, 231);
+            color: navy;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-weight: bold;
+             transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+        nav a:hover {
+            background-color: rgb(8, 171, 338);
+            color: white;
+            transform: translateY(-2px);
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: #f4f4f4;
+            border-radius: 8px;
+        }
+        h2, h3 {
+            color: navy;
+        }
+        section {
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .group-photo-box {
+            text-align: center;
+        }
+        .group-photo-box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 3px solid navy;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid navy;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: navy;
+            color: white;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+             background:linear-gradient(to right, rgb(1, 1, 48),rgb(1, 1, 57));
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Web Tech 1: About Our Group</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Meet the Team Behind This Website</h2>
+        <p>We are a group of 8 Web Technology 1 students working together to build a beginner-friendly HTML educational website.</p>
+
+        <!-- Group Photo -->
+        <section class="group-photo-box">
+            <h3>Our Group Photo</h3>
+            <img src="image_2d01698f.jpg" alt="Our Group Together">
+        </section>
+
+        <!-- Members & Overall Work Table -->
+        <section>
+            <h3>Member Information &amp; Overall Work</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Member Name</th>
+                        <th>Registration Number</th>
+                        <th>Assigned Role / Topic</th>
+                       
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Felix Odero</td>
+                        <td>SIT/B/01-04445/2025</td>
+                        <td>Head of Group (Leader)</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jonathan Mwanza</td>
+                        <td>SIT/B/01-04373/2025</td>
+                        <td>Group Co-Leader</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Marvelous Auma</td>
+                        <td>SIT/B/01-04389/2025</td>
+                        <td>Tables Lead</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Hope Wangari</td>
+                        <td>SIT/B/01-04367/2025</td>
+                        <td>Forms Lead</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Amos Odhiambo</td>
+                        <td>SIT/B/01-01333/2025</td>
+                        <td>Frames Lead</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Jeremiah Leshan</td>
+                        <td>SIT/B/01-04396/2025</td>
+                        <td>Images &amp; Links Lead</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Esther Simon</td>
+                        <td>SIT/B/01-04361/2025</td>
+                        <td>List Lead</td>
+                        
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Cornelius Wawire</td>
+                        <td>SIT/B/01-04476/2025</td>
+                        <td>Headings Lead</td>
+                        
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Technology 1 Alfa Group Portfolio</p>
+    </footer>
+
+</body>
+</html>

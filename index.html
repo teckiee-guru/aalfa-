@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - HTML Tutorial & Digital Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding-top: 85px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #001f3f, #021c34 );
+            color: #1a1a1a;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background:linear-gradient(to right, rgb(1, 1, 48),rgb(1, 1, 57));
+            color: white;
+            padding: 15px 25px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        nav a {
+            text-decoration: none;
+            background-color: rgb(8, 171, 231);
+            color: navy;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+        nav a:hover {
+            background-color: rgb(8, 171, 338);
+            color: white;
+            transform: translateY(-2px);
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #f4f4f4;
+            padding: 25px;
+            border-radius: 8px;
+        }
+        h2, h3 {
+            color: navy;
+        }
+        section {
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .member-card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background-color: #f0f8ff;
+            padding: 10px;
+            border-left: 4px solid navy;
+            margin-bottom: 10px;
+        }
+        .member-card img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid navy;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid navy;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: navy;
+            color: white;
+        }
+        input {
+            padding: 6px;
+            border: 1px solid navy;
+            border-radius: 4px;
+        }
+        button {
+            background-color: navy;
+            color: white;
+            padding: 7px 14px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        iframe {
+            border: 2px solid navy;
+            border-radius: 4px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+             background:linear-gradient(to right, rgb(1, 1, 48),rgb(1, 1, 57));
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Web Tech 1: HTML Tutorial</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Learn How to Build a Simple Website with HTML</h2>
+        <p>Welcome! This website teaches beginners how to create a simple webpage using the 6 core building blocks of HTML. Each topic below is led by one of our group members, overseen by our two group leaders.</p>
+
+        <!-- Group Leaders (Members 7 & 8) -->
+        <section>
+            <h3>Project Leaders &amp; Overall Coordination</h3>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Group Leader 1 Photo">
+                <div>
+                    <strong>Felix Odero(Head of Group):</strong> Oversees overall project coordination, page structure, and team leadership.
+                </div>
+            </div>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Group Leader 2 Photo">
+                <div>
+                    <strong>Jonathan Mwanza(Co-Leader):</strong> Oversees layout design, styling, and final review.
+                </div>
+            </div>
+        </section>
+
+        <!-- Topic 1: Headings (Member 1) -->
+        <section>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Member 1 Photo">
+                <div>
+                    <strong>Topic 1: HTML Headings</strong> — Led by <em>Cornelius Wawire</em>
+                </div>
+            </div>
+            <p>Headings define titles and subtitles using tags from <code>&lt;h1&gt;</code> (largest) to <code>&lt;h6&gt;</code> (smallest).</p>
+            <h4>Example Output:</h4>
+            <h1>This is an H1 Heading</h1>
+            <h3>This is an H3 Heading</h3>
+        </section>
+
+        <!-- Topic 2: Lists (Member 2) -->
+        <section>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Member 2 Photo">
+                <div>
+                    <strong>Topic 2: HTML Lists</strong> — Led by <em>Esther Simon</em>
+                </div>
+            </div>
+            <p>Lists group related items together using <code>&lt;ul&gt;</code> (bulleted) or <code>&lt;ol&gt;</code> (numbered).</p>
+            <h4>Example Output:</h4>
+            <ul>
+                <li>HTML Document Structure</li>
+                <li>Internal Page Styling</li>
+                <li>Web Page Navigation</li>
+            </ul>
+        </section>
+
+        <!-- Topic 3: Table (Member 3) -->
+        <section>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Member 3 Photo">
+                <div>
+                    <strong>Topic 3: HTML Tables</strong> — Led by <em>Marvelous Auma</em>
+                </div>
+            </div>
+            <p>Tables organize data into rows (<code>&lt;tr&gt;</code>), headers (<code>&lt;th&gt;</code>), and cells (<code>&lt;td&gt;</code>).</p>
+            <h4>Example Output:</h4>
+            <table>
+                <tr>
+                    <th>Tag</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>&lt;table&gt;</td>
+                    <td>Creates the table container</td>
+                </tr>
+                <tr>
+                    <td>&lt;tr&gt;</td>
+                    <td>Defines a table row</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Topic 4: Forms (Member 4) -->
+        <section>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Member 4 Photo">
+                <div>
+                    <strong>Topic 4: HTML Forms</strong> — Led by <em>Hope waweru</em>
+                </div>
+            </div>
+            <p>Forms collect user input using <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, and <code>&lt;button&gt;</code>.</p>
+            <h4>Example Output:</h4>
+            <form>
+                <label for="sample-name">Your Name:</label>
+                <input type="text" id="sample-name" placeholder="Enter your name">
+                <button type="button">Submit</button>
+            </form>
+        </section>
+
+        <!-- Topic 5: Frame (Member 5) -->
+        <section>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Member 5 Photo">
+                <div>
+                    <strong>Topic 5: HTML Frames</strong> — Led by <em>Amos Odhiambo</em>
+                </div>
+            </div>
+            <p>An <code>&lt;iframe&gt;</code> embeds another webpage directly inside your current page.</p>
+            <h4>Example Output:</h4>
+            <iframe src="about.html" width="100%" height="150" title="Embedded About Page Preview"></iframe>
+        </section>
+
+        <!-- Topic 6: Images and Links (Member 6) -->
+        <section>
+            <div class="member-card">
+                <img src="image_2d01698f.jpg" alt="Member 6 Photo">
+                <div>
+                    <strong>Topic 6: Images &amp; Links</strong> — Led by <em>Jeremiah Leshan</em>
+                </div>
+            </div>
+            <p>Images use <code>&lt;img src="..."&gt;</code> and clickable links use <code>&lt;a href="..."&gt;</code>.</p>
+            <h4>Example Output:</h4>
+            <p>Visit <a href="https://w3schools.com" target="_blank">W3Schools HTML Tutorial</a> to practice more tags.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Technology 1 Alfa Group Portfolio</p>
+    </footer>
+
+</body>
+</html>

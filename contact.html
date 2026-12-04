@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Interests -Alfa Group Digital Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding-top: 85px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #001f3f, #021c34 );
+            color: #1a1a1a;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background:linear-gradient(to right, rgb(1, 1, 48),rgb(1, 1, 57));
+            color: white;
+            padding: 15px 25px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        nav a {
+            text-decoration: none;
+            background-color: rgb(8, 171, 231);
+            color: navy;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+        nav a:hover {
+            background-color: rgb(8, 171, 338);
+            color: white;
+            transform: translateY(-2px);
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: #f4f4f4;
+            border-radius: 8px;
+        }
+        h2, h3 {
+            color: navy;
+        }
+        section {
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .whatsapp-btn:hover {
+            background-color: #1ebe5d;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid navy;
+            border-radius: 4px;
+        }
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+             background:linear-gradient(to right, rgb(1, 1, 48),rgb(1, 1, 57));
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Web Tech 1: Contact &amp; Interests</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Get More Information &amp; Connect With Us</h2>
+        <p>Want to learn more about HTML or collaborate with our group? Contact our Head of Group directly on WhatsApp using the link below, or fill out our inquiry form.</p>
+
+        <!-- Head of Group Direct WhatsApp Contact -->
+        <section>
+            <h3>Head of Group Direct Contact (WhatsApp)</h3>
+            <p>Press the number below to open a direct WhatsApp chat with our Head of Group:</p>
+            <!-- Replace 254700000000 with the actual phone number (country code + number without + or leading 0) -->
+            <p>
+                <strong>Head of Group:</strong> 
+                <a class="whatsapp-btn" href="https://wa.me" target="_blank">+254 797753845 (Chat on WhatsApp)</a>
+            </p>
+        </section>
+
+        <!-- Additional Information & Group Interests -->
+        <section>
+            <h3>Additional Information &amp; Group Interests</h3>
+            <p>Beyond building basic HTML pages, our group is passionate about learning modern web development and helping fellow students get started with coding. Our main areas of interest include:</p>
+            <ul>
+                <li>Web Structure &amp; Semantic HTML5</li>
+                <li>Frontend Web Design &amp; Layout Styling</li>
+                <li>Peer-to-Peer Coding Tutorials</li>
+                <li>Collaborative Software Engineering Projects</li>
+            </ul>
+        </section>
+
+        <!-- Inquiry Form -->
+        <section>
+            <h3>Send Us a Message</h3>
+            <form action="#" method="post">
+                <p>
+                    <label for="visitor-name">Full Name:</label><br>
+                    <input type="text" id="visitor-name" name="visitor-name" required>
+                </p>
+                <p>
+                    <label for="visitor-email">Email Address:</label><br>
+                    <input type="email" id="visitor-email" name="visitor-email" required>
+                </p>
+                <p>
+                    <label for="visitor-message">What would you like to learn more about?</label><br>
+                    <textarea id="visitor-message" name="visitor-message" rows="4"></textarea>
+                </p>
+                <button type="submit">Send Inquiry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Technology 1 Alfa Group Portfolio</p>
+    </footer>
+
+</body>
+</html>
